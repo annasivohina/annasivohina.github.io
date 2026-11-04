@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Спасибо за покупку — Анна Сивохина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F2EBDD;--bord:#5C1A24;--ink:#16110F;--olive:#6B6A3A;--olive2:#5A5930;--white:#FFFFFF;--red:#B3202C;--muted:#5E5550;
+  --osw:"Oswald","Arial Narrow",Arial,sans-serif;--cor:"Cormorant Garamond",Georgia,serif;--hand:"Caveat",cursive}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--cor);font-weight:500;font-size:20px;line-height:1.4;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.lab{font-family:var(--osw);font-weight:500;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+/* блок «Спасибо»: оливковые полосы, как первый экран сайта */
+.s-thanks{min-height:100vh;background:repeating-linear-gradient(90deg,var(--olive) 0 52px,var(--olive2) 52px 104px);display:flex;align-items:center;justify-content:center;padding:48px 16px}
+.card{position:relative;width:100%;max-width:720px;background:var(--cream);border-radius:28px;padding:48px 48px 40px;box-shadow:0 18px 50px rgba(0,0,0,.22)}
+.card .lab{color:var(--olive)}
+h1{font-family:var(--osw);font-weight:700;text-transform:uppercase;color:var(--bord);font-size:clamp(44px,7vw,76px);line-height:1.02;margin:12px 0 14px}
+.lead{font-style:italic;font-size:clamp(22px,2.6vw,28px);line-height:1.25;margin:0 0 28px}
+.steps{list-style:none;margin:0 0 30px;padding:0}
+.steps li{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:start;border-top:2px solid var(--ink);padding:16px 0}
+.steps li:last-child{border-bottom:2px solid var(--ink)}
+.steps b{font-family:var(--osw);font-weight:700;font-size:40px;line-height:1;color:var(--bord)}
+.steps p{margin:4px 0 0}
+.steps a{color:var(--bord);font-weight:600;overflow-wrap:anywhere}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--osw);font-weight:500;font-size:18px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border-radius:999px;padding:17px 28px;background:var(--olive);color:var(--cream)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 26px}
+.home{font-family:var(--osw);font-weight:500;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--bord);text-decoration:none;border-bottom:2px solid var(--bord);padding-bottom:2px}
+.pen{position:absolute;right:40px;top:-26px;background:var(--white);border:2px solid var(--ink);padding:8px 16px;transform:rotate(-4deg);font-family:var(--hand);font-weight:600;font-size:28px;color:var(--red)}
+@media (max-width:600px){
+  .card{padding:40px 22px 30px;border-radius:22px}
+  .steps li{grid-template-columns:48px 1fr;gap:12px}
+  .steps b{font-size:32px}
+  .btn{width:100%;justify-content:center;font-size:16px;padding:16px 18px}
+  .pen{right:18px;font-size:24px}
+  .wait{display:none}
+}
+</style>
+</head>
+<body>
+<section id="thanks" class="s-thanks">
+  <div class="card">
+    <span class="pen">гайд уже ваш</span>
+    <span class="lab">Оплата прошла</span>
+    <h1>Спасибо за покупку!</h1>
+    <p class="lead">«Claude для маркетолога» — PDF на 35 страниц и файл с 60 запросами.</p>
+    <ol class="steps">
+      <li><b>01</b><p>Ссылка на гайд и файл с запросами придёт на почту, которую вы указали при оплате, в течение 24 часов.</p></li>
+      <li><b>02</b><p>Чек придёт на ту же почту автоматически.</p></li>
+      <li><b>03</b><p>Письма нет? Проверьте «Спам» и «Промоакции», а потом напишите мне: <a href="mailto:sivokhina.a.m@gmail.com">sivokhina.a.m@gmail.com</a>.</p></li>
+    </ol>
+    <div class="row">
+      <a class="btn" href="https://t.me/anna_sivohina" target="_blank" rel="noopener"><span class="wait">Пока ждёте — </span>в Telegram-канал&nbsp;↗</a>
+      <a class="home" href="index.html">На главную</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>
