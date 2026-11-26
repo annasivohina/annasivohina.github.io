@@ -44,12 +44,12 @@ h1{font-family:var(--osw);font-weight:700;text-transform:uppercase;color:var(--b
 <body>
 <section id="thanks" class="s-thanks">
   <div class="card">
-    <span class="pen">гайд уже ваш</span>
+    <span class="pen" id="pen">материалы уже ваши</span>
     <span class="lab">Оплата прошла</span>
     <h1>Спасибо за покупку!</h1>
-    <p class="lead">«Claude для маркетолога» — PDF на 35 страниц и файл с 60 запросами.</p>
+    <p class="lead" id="lead">Что будет дальше — три шага ниже.</p>
     <ol class="steps">
-      <li><b>01</b><p>Ссылка на гайд и файл с запросами придёт на почту, которую вы указали при оплате, в течение 24 часов.</p></li>
+      <li><b>01</b><p id="step1">Ссылка на материалы придёт на почту, которую вы указали при оплате, в течение 24 часов.</p></li>
       <li><b>02</b><p>Чек придёт на ту же почту автоматически.</p></li>
       <li><b>03</b><p>Письма нет? Проверьте «Спам» и «Промоакции», а потом напишите мне: <a href="mailto:sivokhina.a.m@gmail.com">sivokhina.a.m@gmail.com</a>.</p></li>
     </ol>
@@ -59,5 +59,20 @@ h1{font-family:var(--osw);font-weight:700;text-transform:uppercase;color:var(--b
     </div>
   </div>
 </section>
+<script>
+/* Robokassa возвращает на эту страницу сумму оплаты (OutSum): по ней показываем, что купили. Нет суммы — остаётся общий текст. */
+(function(){
+  var q=new URLSearchParams(location.search), sum=parseFloat((q.get("OutSum")||q.get("outsum")||"").replace(",","."));
+  var p={
+    guide:{pen:"гайд уже ваш",lead:"«Claude для маркетолога» — PDF на 35 страниц и файл с 60 запросами.",step:"Ссылка на гайд и файл с запросами придёт на почту, которую вы указали при оплате, в течение 24 часов."},
+    nabor:{pen:"набор уже ваш",lead:"«Набор маркетолога» — 8 документов и бонус: PDF и редактируемые шаблоны.",step:"Ссылка на набор придёт на почту, которую вы указали при оплате, в течение 24 часов."}
+  };
+  var k=(sum===2990||sum===3590)?"guide":(sum===790||sum===990)?"nabor":null;
+  if(!k) return;
+  document.getElementById("pen").textContent=p[k].pen;
+  document.getElementById("lead").textContent=p[k].lead;
+  document.getElementById("step1").textContent=p[k].step;
+})();
+</script>
 </body>
 </html>
