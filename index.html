@@ -1,6 +1,19 @@
 <!doctype html>
 <html lang="ru">
 <head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114900769', 'ym');
+    ym(114900769, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114900769" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude для маркетолога — гайд Анны Сивохиной</title>
@@ -511,7 +524,7 @@ details p{margin:14px 0 0;max-width:60ch}
    Пока ссылки нет, кнопки ведут к блоку цены. */
 const PAY_URL = "https://auth.robokassa.ru/merchant/Invoice/0_5bOk0zMEKDgtVXgfayhQ";        // ссылка на оплату по цене старта, 2 990 ₽ (Robokassa, виджет гайда, 26.11)
 const PAY_URL_FULL = "";   // ссылка на оплату по полной цене, 3 590 ₽ (с 1 января)
-const METRIKA_ID = "";     // номер счётчика Яндекс Метрики (цифры), цель «buy_click» — нажатие на любую кнопку «Купить»
+const METRIKA_ID = "114900769";     // номер счётчика Яндекс Метрики (цифры), цель «buy_click» — нажатие на любую кнопку «Купить»
 const isLate = document.documentElement.classList.contains("late");
 const payUrl = isLate ? (PAY_URL_FULL || PAY_URL) : PAY_URL;
 if (payUrl) document.querySelectorAll(".pay").forEach(a => { a.href = payUrl; a.target = "_blank"; a.rel = "noopener"; });
